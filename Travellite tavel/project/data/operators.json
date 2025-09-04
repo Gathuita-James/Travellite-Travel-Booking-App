@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Express Lines",
+    "rating": 4.5,
+    "busTypes": ["Standard", "Premium", "Luxury"]
+  },
+  {
+    "id": "2",
+    "name": "Metro Transit",
+    "rating": 4.2,
+    "busTypes": ["Standard", "Premium"]
+  },
+  {
+    "id": "3",
+    "name": "Comfort Coach",
+    "rating": 4.8,
+    "busTypes": ["Premium", "Luxury"]
+  },
+  {
+    "id": "4",
+    "name": "City Connect",
+    "rating": 4.0,
+    "busTypes": ["Standard"]
+  },
+  {
+    "id": "5",
+    "name": "Elite Travel",
+    "rating": 4.7,
+    "busTypes": ["Luxury"]
+  }
+]

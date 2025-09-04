@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "routeId": "1",
+    "operatorId": "1",
+    "departureTime": "08:00",
+    "arrivalTime": "12:30",
+    "duration": "4h 30m",
+    "busType": "Premium",
+    "amenities": ["WiFi", "AC", "Reclining Seats", "USB Charging"],
+    "availableSeats": 15,
+    "totalSeats": 40
+  },
+  {
+    "id": "2",
+    "routeId": "1",
+    "operatorId": "2",
+    "departureTime": "14:00",
+    "arrivalTime": "18:45",
+    "duration": "4h 45m",
+    "busType": "Standard",
+    "amenities": ["AC", "USB Charging"],
+    "availableSeats": 22,
+    "totalSeats": 35
+  },
+  {
+    "id": "3",
+    "routeId": "2",
+    "operatorId": "3",
+    "departureTime": "09:30",
+    "arrivalTime": "15:20",
+    "duration": "5h 50m",
+    "busType": "Luxury",
+    "amenities": ["WiFi", "AC", "Reclining Seats", "USB Charging", "Entertainment", "Meals"],
+    "availableSeats": 8,
+    "totalSeats": 28
+  },
+  {
+    "id": "4",
+    "routeId": "2",
+    "operatorId": "1",
+    "departureTime": "16:15",
+    "arrivalTime": "22:00",
+    "duration": "5h 45m",
+    "busType": "Premium",
+    "amenities": ["WiFi", "AC", "Reclining Seats", "USB Charging"],
+    "availableSeats": 12,
+    "totalSeats": 40
+  },
+  {
+    "id": "5",
+    "routeId": "3",
+    "operatorId": "4",
+    "departureTime": "07:45",
+    "arrivalTime": "11:30",
+    "duration": "3h 45m",
+    "busType": "Standard",
+    "amenities": ["AC", "USB Charging"],
+    "availableSeats": 18,
+    "totalSeats": 35
+  },
+  {
+    "id": "6",
+    "routeId": "3",
+    "operatorId": "5",
+    "departureTime": "13:20",
+    "arrivalTime": "16:50",
+    "duration": "3h 30m",
+    "busType": "Luxury",
+    "amenities": ["WiFi", "AC", "Reclining Seats", "USB Charging", "Entertainment"],
+    "availableSeats": 5,
+    "totalSeats": 24
+  }
+]

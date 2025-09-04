@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "origin": "New York",
+    "destination": "Washington D.C.",
+    "originCode": "NYC",
+    "destinationCode": "WAS"
+  },
+  {
+    "id": "2",
+    "origin": "Los Angeles",
+    "destination": "San Francisco",
+    "originCode": "LAX",
+    "destinationCode": "SFO"
+  },
+  {
+    "id": "3",
+    "origin": "Miami",
+    "destination": "Orlando",
+    "originCode": "MIA",
+    "destinationCode": "ORL"
+  },
+  {
+    "id": "4",
+    "origin": "Boston",
+    "destination": "New York",
+    "originCode": "BOS",
+    "destinationCode": "NYC"
+  },
+  {
+    "id": "5",
+    "origin": "Chicago",
+    "destination": "Detroit",
+    "originCode": "CHI",
+    "destinationCode": "DET"
+  },
+  {
+    "id": "6",
+    "origin": "Seattle",
+    "destination": "Portland",
+    "originCode": "SEA",
+    "destinationCode": "PDX"
+  }
+]

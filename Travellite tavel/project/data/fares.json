@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "scheduleId": "1",
+    "seatClass": "Economy",
+    "price": 45,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 24 hours before departure",
+      "modification": "Modifications allowed with $5 fee"
+    }
+  },
+  {
+    "id": "2",
+    "scheduleId": "1",
+    "seatClass": "Business",
+    "price": 65,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 12 hours before departure",
+      "modification": "Free modifications allowed"
+    }
+  },
+  {
+    "id": "3",
+    "scheduleId": "2",
+    "seatClass": "Economy",
+    "price": 35,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 24 hours before departure",
+      "modification": "Modifications allowed with $5 fee"
+    }
+  },
+  {
+    "id": "4",
+    "scheduleId": "3",
+    "seatClass": "Economy",
+    "price": 85,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 24 hours before departure",
+      "modification": "Modifications allowed with $5 fee"
+    }
+  },
+  {
+    "id": "5",
+    "scheduleId": "3",
+    "seatClass": "Business",
+    "price": 120,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 12 hours before departure",
+      "modification": "Free modifications allowed"
+    }
+  },
+  {
+    "id": "6",
+    "scheduleId": "4",
+    "seatClass": "Economy",
+    "price": 75,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 24 hours before departure",
+      "modification": "Modifications allowed with $5 fee"
+    }
+  },
+  {
+    "id": "7",
+    "scheduleId": "5",
+    "seatClass": "Economy",
+    "price": 25,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 24 hours before departure",
+      "modification": "Modifications allowed with $5 fee"
+    }
+  },
+  {
+    "id": "8",
+    "scheduleId": "6",
+    "seatClass": "Business",
+    "price": 55,
+    "currency": "USD",
+    "policies": {
+      "cancellation": "Free cancellation up to 12 hours before departure",
+      "modification": "Free modifications allowed"
+    }
+  }
+]
